@@ -1,3 +1,7 @@
-.ti-cursor-third {
-  --ti-cursor-color: #ffb823;
+.ti-cursor-flame {
+  --ti-cursor-color: #f46036;
+}
+
+.dark .ti-cursor-flame {
+  --ti-cursor-color: #ffffff;
 }
